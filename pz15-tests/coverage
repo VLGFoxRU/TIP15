@@ -1,0 +1,16 @@
+mode: set
+example.com/pz15-tests/internal/mathx/mathx.go:6.24,8.2 1 1
+example.com/pz15-tests/internal/mathx/mathx.go:11.36,12.12 1 1
+example.com/pz15-tests/internal/mathx/mathx.go:12.12,14.3 1 1
+example.com/pz15-tests/internal/mathx/mathx.go:15.2,15.19 1 1
+example.com/pz15-tests/internal/stringsx/stringsx.go:4.37,5.13 1 1
+example.com/pz15-tests/internal/stringsx/stringsx.go:5.13,7.3 1 1
+example.com/pz15-tests/internal/stringsx/stringsx.go:8.2,8.19 1 1
+example.com/pz15-tests/internal/stringsx/stringsx.go:8.19,10.3 1 1
+example.com/pz15-tests/internal/stringsx/stringsx.go:11.2,11.16 1 1
+example.com/pz15-tests/internal/service/service.go:11.34,13.2 1 1
+example.com/pz15-tests/internal/service/service.go:16.62,17.17 1 1
+example.com/pz15-tests/internal/service/service.go:17.17,19.3 1 0
+example.com/pz15-tests/internal/service/service.go:21.2,22.16 2 1
+example.com/pz15-tests/internal/service/service.go:22.16,24.3 1 1
+example.com/pz15-tests/internal/service/service.go:26.2,26.21 1 1
